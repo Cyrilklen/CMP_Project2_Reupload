@@ -1,0 +1,111 @@
+
+        /* styles the whole webpage */
+        body {
+        font-family: Comic Sans, cursive, sans-serif;
+        font-style: italic;
+        font-size: 20px;
+
+        background-color:grey;
+        background-image: url("./imagessssss/Einstein\ and\ Klenam.jpeg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+        
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+
+            /* centers calculator on page */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* calculator box */
+        .calculator{
+            background-color: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            width: 280px;
+            
+            
+        }
+
+        /* display screen */
+        #display{
+            width: 100%;
+            height: 50px;
+            margin-bottom: 15px;
+            font-size: 24px;
+            text-align: right;
+            padding-right: 10px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        /* this is the grid for the buttons */
+        .buttons{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        /* make the shape of how I want the buttons to look*/
+        button{
+            height: 50px;
+            font-size: 20px;
+            border: none;
+            background-color: #e6e6e6;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        /* this is what I use to create the hover effect */
+        button:hover{
+            background-color: #d4d4d4;
+        }
+
+        /* equal button styling */
+        .equal{
+            background-color: #4d8df7;
+            color: white;
+            grid-row: span 4;
+            height: 270px;
+        }
+
+        .equal:hover{
+            background-color: #3574db;
+        }
+
+        .title {
+    display: flex; 
+    
+    color: rgb(14, 1, 1);
+    float: left;
+    position: absolute;
+    top: 0;
+    left: 0;
+        }
+
+        .site-footer{
+            text-align: right;
+            border-top: 4px solid;
+            background-color:azure;
+            position: absolute;
+        bottom: 0;
+        right: 0;
+        }
+
+        .clearfix{
+            clear: both;
+        }
+
+
+
+        
+    

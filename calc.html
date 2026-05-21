@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- tells the browser this is an HTML5 document -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- allows English characters and symbols -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Klenam Einstein's Calculator</title>
+
+    <meta name="author" content="Klenam Atigbor">
+
+    <!-- connects HTML to CSS file -->
+    <link rel="stylesheet" href="styles.css">
+
+
+
+
+   
+</head>
+
+<body>
+
+<script src="script.js"></script>
+
+    <div class="title">  
+    <h1> Klenam Einstein's Brain</h1>  
+</div>
+    <div class="calculator">
+
+        <!-- display screen -->
+        <input type="text" id="display" readonly>
+
+        <!-- these are tje calculator buttons -->
+        <div class="buttons">
+
+            <!-- operators -->
+            <button onclick="appendValue('+')">+</button>
+            <button onclick="appendValue('-')">-</button>
+            <button onclick="appendValue('*')">*</button>
+            <button onclick="appendValue('/')">÷</button>
+
+            <!-- theses are the numbers -->
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+
+            <!-- this is the equal button -->
+            <button class="equal" onclick="calculate()">=</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+
+            <button onclick="appendValue('0')">0</button>
+
+            <!-- this is the decimal button -->
+            <button onclick="appendValue('.')">.</button>
+
+            <!-- this is the clear button -->
+            <button onclick="clearDisplay()">C</button>
+
+        </div>
+    </div>
+<div class="clearfix"></div>
+    <footer class="site-footer">
+<p> HireMe Executive: Klenam Atigbor</p>
+<p>Contact: cyrilklen938@gmail.com</p>
+
+</footer>
+
+
+</body>
+</html>
